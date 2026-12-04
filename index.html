@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -54,18 +53,34 @@
       color: #8f8f98;
       font-size: 14px;
     }
+    html { scroll-padding-top: 20px; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 36px; }
+    nav a { padding: 8px 14px; border: 1px solid #55515e; border-radius: 999px; text-decoration: none; }
+    a { overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid #e7c3fa; outline-offset: 4px; }
+    article + article { border-top: 1px solid #55515e; margin-top: 64px; padding-top: 32px; }
+    .policy-title { font-size: clamp(26px, 5vw, 36px); line-height: 1.25; }
+    article h3 { font-size: 21px; margin-top: 36px; margin-bottom: 12px; }
+    @media (max-width: 480px) { main { padding: 32px 20px 56px; } }
   </style>
 </head>
 <body>
 <main>
   <div class="brand">Timark</div>
   <h1>Privacy Policy</h1>
-  <p class="date"><strong>Effective Date:</strong> October 22, 2026</p>
+  <nav aria-label="Language / Langue / 语言">
+    <a href="#en" lang="en">English</a>
+    <a href="#fr" lang="fr">Français</a>
+    <a href="#zh" lang="zh-Hans">简体中文</a>
+  </nav>
+  <article id="en" lang="en" aria-labelledby="en-title">
+  <h2 class="policy-title" id="en-title">English</h2>
+  <p class="date"><strong>Effective Date:</strong> December 4, 2026</p>
 
   <p>Timark is an iOS app that helps you organize items, set countdowns, and receive reminders.</p>
-  <p>Your privacy matters. Timark is designed to keep your item information on your device, without requiring an account or uploading your content to our servers.</p>
+  <p>Your privacy matters. Timark is designed to keep your item information on your device, without requiring a Timark account or automatically uploading your item content to our servers.</p>
 
-  <h2>1. Information Stored on Your Device</h2>
+  <h3>1. Information Stored on Your Device</h3>
   <p>Timark stores the following information locally on your device:</p>
   <ul>
     <li>Photos you take within the app, including thumbnails and temporary capture drafts.</li>
@@ -74,45 +89,47 @@
     <li>App preferences and information needed to maintain your items.</li>
   </ul>
   <p>This information is used to provide Timark's core features.</p>
-  <p>Timark does not upload this content to developer-operated servers.</p>
+  <p>Timark does not automatically upload this item content to developer-operated servers. Information you choose to send by email is handled as described below.</p>
 
-  <h2>2. Camera Access</h2>
+  <h3>2. Camera Access</h3>
   <p>Timark requests access to your camera so you can photograph items and replace existing item photos.</p>
-  <p>Photos captured in Timark are stored in the app's local storage.</p>
+  <p>Photos captured in Timark are stored in the app's local storage and may retain original image metadata, such as capture details and image orientation.</p>
+  <p>Timark uses Apple Vision to recognize text and suggest dates on your device. Photos and recognized text are not sent to an external OCR service for this recognition.</p>
   <p>Timark does not require access to your photo library or microphone for these features.</p>
 
-  <h2>3. Notifications</h2>
+  <h3>3. Notifications</h3>
   <p>With your permission, Timark schedules local notifications for countdown reminders.</p>
   <p>Notifications may include item names, custom text, or photo thumbnails. Depending on your iOS notification settings, this information may appear on your Lock Screen.</p>
   <p>You can manage notification permissions and preview visibility through iOS Settings.</p>
 
-  <h2>4. Data Collection and Tracking</h2>
+  <h3>4. Data Collection and Tracking</h3>
   <p>Timark does not currently:</p>
   <ul>
     <li>Require user registration or a Timark account.</li>
-    <li>Collect or transmit your item content to developer-operated servers.</li>
+    <li>Automatically upload your item content to developer-operated servers.</li>
     <li>Use advertising trackers.</li>
     <li>Use third-party analytics SDKs.</li>
     <li>Sell your personal data.</li>
   </ul>
-  <p>Timark's core item-management features operate locally on your device.</p>
+  <p>Timark's core item-management features operate locally on your device. This does not mean that all information always stays on your device: Apple services, device backups, support emails, and visits to this website involve separate processing described in this policy.</p>
+  <p>Apple may process crash reports and diagnostic information under its own privacy practices and your applicable settings. Depending on those settings and Apple's services, diagnostic information may be made available to the developer to help investigate problems. Timark may also produce local error logs for troubleshooting.</p>
 
-  <h2>5. In-App Purchases</h2>
+  <h3>5. In-App Purchases</h3>
   <p>Timark may offer optional one-time purchases through Apple's In-App Purchase system.</p>
   <p>Purchases, payment processing, and purchase restoration are handled through Apple and StoreKit.</p>
   <p>Timark does not directly collect your payment card information. Apple's processing of purchase-related information is governed by Apple's applicable privacy practices.</p>
 
-  <h2>6. Device Backups</h2>
+  <h3>6. Device Backups</h3>
   <p>Although Timark does not provide its own cloud synchronization service, app data may be included in backups managed by iOS, iCloud, or your computer, depending on your device settings.</p>
-  <p>Those backups are managed through Apple's systems and your selected backup configuration.</p>
+  <p>Those backups are managed through Apple's systems and your selected backup configuration. Deleting an item in Timark does not immediately remove every copy from existing backups; backup retention and deletion depend on the relevant backup system and settings.</p>
 
-  <h2>7. Data Retention and Deletion</h2>
+  <h3>7. Data Retention and Deletion</h3>
   <p>Your item information remains stored locally while you use Timark, unless you delete or modify it.</p>
   <p>You can delete individual items within the app. When an item or draft is removed, Timark performs local cleanup of associated records and image files. Some cleanup operations may be completed later if an earlier attempt fails.</p>
   <p>Uninstalling Timark generally removes its locally stored app data, subject to any existing device backups and applicable iOS behavior.</p>
-  <p>Timark does not maintain a developer-operated account or server-side copy of your item content for you to request deletion of.</p>
+  <p>Timark does not maintain a developer-operated account or automatically uploaded server-side copy of your item content. This does not include information you voluntarily send to us for support.</p>
 
-  <h2>8. Your Choices</h2>
+  <h3>8. Your Choices</h3>
   <p>You can:</p>
   <ul>
     <li>Allow or deny camera access in iOS Settings.</li>
@@ -121,15 +138,115 @@
     <li>Remove the app from your device.</li>
   </ul>
 
-  <h2>9. Changes to This Policy</h2>
+  <h3>9. Changes to This Policy</h3>
   <p>We may update this Privacy Policy if Timark's features or data practices change.</p>
   <p>The updated policy will be published at the same public Privacy Policy URL, with a revised effective date when appropriate.</p>
 
-  <h2>10. Contact</h2>
+  <h3>10. Support Email</h3>
+  <p>If you email us, we receive the email address you use, your message, and any attachments you choose to send. We use this information to respond to your request and investigate the issue you describe. Email delivery and storage involve the email service providers used by you and us.</p>
+  <p>Please send only information needed for your request. You can contact us to request deletion of support correspondence; handling that request may depend on applicable retention obligations and the email provider's backup and deletion processes.</p>
+
+  <h3>11. Website Hosting</h3>
+  <p>This privacy policy website is hosted on GitHub Pages. When you visit, GitHub may process technical request information, such as your IP address and browser or request details, to deliver and operate the website under its own privacy practices. This page does not include advertising, analytics SDKs, or tracking scripts.</p>
+
+  <h3>12. Contact</h3>
   <p>If you have questions about this Privacy Policy or Timark's privacy practices, please contact:</p>
-  <p><a href="mailto:woshiaoxiang@live.cn">woshiaoxiang@live.cn</a></p>
+  <p><a href="mailto:woshiaojing@gmail.com">woshiaojing@gmail.com</a></p>
+
+  </article>
+
+<article id="fr" lang="fr" aria-labelledby="fr-title">
+<h2 class="policy-title" id="fr-title">Politique de confidentialité</h2>
+<p class="date"><strong>Date d’entrée en vigueur :</strong> 4 décembre 2026</p>
+<p>Timark est une application iOS qui vous aide à organiser vos objets, à définir des comptes à rebours et à recevoir des rappels.</p>
+<p>Timark est conçu pour conserver les informations sur vos objets sur votre appareil, sans compte Timark ni transfert automatique de leur contenu vers nos serveurs.</p>
+<h3>1. Informations stockées sur votre appareil</h3>
+<p>Timark conserve localement :</p>
+<ul><li>Les photos prises dans l’application, leurs miniatures et les brouillons temporaires de capture.</li><li>Les noms des objets, les textes personnalisés et les catégories.</li><li>Les dates et durées des comptes à rebours et les réglages des rappels.</li><li>Les préférences de l’application et les informations nécessaires à la gestion de vos objets.</li></ul>
+<p>Ces informations servent aux fonctions principales de Timark. L’application ne transfère pas automatiquement ce contenu vers des serveurs exploités par le développeur. Les informations que vous choisissez d’envoyer par e-mail sont traitées comme décrit ci-dessous.</p>
+<h3>2. Accès à l’appareil photo et reconnaissance des dates</h3>
+<p>Timark demande l’accès à l’appareil photo pour photographier vos objets et remplacer leurs photos. Les photos sont conservées dans le stockage local de l’application et peuvent garder leurs métadonnées d’origine, notamment des informations de prise de vue et d’orientation.</p>
+<p>Timark utilise Apple Vision pour reconnaître du texte et suggérer des dates directement sur votre appareil. Les photos et le texte reconnu ne sont pas envoyés à un service externe de reconnaissance optique de caractères pour cette opération.</p>
+<p>Ces fonctions ne nécessitent pas l’accès à votre photothèque ni à votre microphone.</p>
+<h3>3. Notifications</h3>
+<p>Avec votre autorisation, Timark programme des notifications locales pour les rappels. Elles peuvent contenir le nom d’un objet, du texte personnalisé ou une miniature. Selon vos réglages iOS, ces informations peuvent apparaître sur l’écran verrouillé.</p>
+<p>Vous pouvez gérer les autorisations et l’affichage des aperçus dans les Réglages iOS.</p>
+<h3>4. Collecte de données et suivi</h3>
+<p>Timark ne demande actuellement ni inscription ni compte Timark, ne transfère pas automatiquement le contenu de vos objets vers des serveurs exploités par le développeur, n’utilise ni traceurs publicitaires ni SDK d’analyse tiers et ne vend pas vos données personnelles.</p>
+<p>Les fonctions principales de gestion des objets fonctionnent localement. Cela ne signifie pas que toutes les informations restent toujours sur votre appareil : les services Apple, les sauvegardes, les e-mails d’assistance et les visites de ce site impliquent les traitements distincts décrits dans cette politique.</p>
+<p>Apple peut traiter des rapports de plantage et des informations de diagnostic selon ses propres pratiques de confidentialité et vos réglages applicables. Selon ces réglages et les services Apple, des informations de diagnostic peuvent être mises à la disposition du développeur pour examiner des problèmes. Timark peut également produire des journaux d’erreur locaux à des fins de dépannage.</p>
+<h3>5. Achats intégrés</h3>
+<p>Timark peut proposer des achats uniques facultatifs via le système d’achats intégrés d’Apple. Les achats, les paiements et la restauration des achats sont gérés par Apple et StoreKit.</p>
+<p>Timark ne collecte pas directement vos informations de carte bancaire. Le traitement des informations liées aux achats par Apple relève de ses pratiques de confidentialité applicables.</p>
+<h3>6. Sauvegardes de l’appareil</h3>
+<p>Timark ne propose pas son propre service de synchronisation dans le cloud. Toutefois, les données de l’application peuvent être incluses dans des sauvegardes gérées par iOS, iCloud ou votre ordinateur, selon vos réglages.</p>
+<p>Ces sauvegardes dépendent des systèmes Apple et de votre configuration. Supprimer un objet dans Timark ne supprime pas immédiatement toutes ses copies dans les sauvegardes existantes ; leur conservation et leur suppression dépendent du système de sauvegarde et de ses réglages.</p>
+<h3>7. Conservation et suppression des données</h3>
+<p>Les informations sur vos objets restent stockées localement tant que vous utilisez Timark, sauf si vous les supprimez ou les modifiez.</p>
+<p>Vous pouvez supprimer des objets dans l’application. Lorsqu’un objet ou un brouillon est supprimé, Timark nettoie les enregistrements et les fichiers image associés. Certaines opérations peuvent être différées en cas d’échec initial.</p>
+<p>La désinstallation de Timark supprime généralement ses données locales, sous réserve des sauvegardes existantes et du fonctionnement d’iOS.</p>
+<p>Timark ne conserve ni compte exploité par le développeur ni copie du contenu de vos objets automatiquement transférée vers un serveur. Cela ne couvre pas les informations que vous nous envoyez volontairement pour obtenir de l’aide.</p>
+<h3>8. Vos choix</h3>
+<ul><li>Autoriser ou refuser l’accès à l’appareil photo dans les Réglages iOS.</li><li>Autoriser ou refuser les notifications et gérer leurs aperçus.</li><li>Modifier ou supprimer vos objets dans Timark.</li><li>Désinstaller l’application.</li></ul>
+<h3>9. Modifications de cette politique</h3>
+<p>Nous pouvons mettre à jour cette politique si les fonctions ou les pratiques de traitement des données de Timark évoluent. La version mise à jour sera publiée à la même adresse, avec une date d’entrée en vigueur révisée si nécessaire.</p>
+<h3>10. E-mails d’assistance</h3>
+<p>Si vous nous écrivez, nous recevons l’adresse e-mail utilisée, votre message et les pièces jointes que vous choisissez d’envoyer. Nous utilisons ces informations pour répondre à votre demande et examiner le problème décrit. L’envoi et le stockage des e-mails font intervenir vos fournisseurs de messagerie et les nôtres.</p>
+<p>Envoyez uniquement les informations nécessaires à votre demande. Vous pouvez nous demander de supprimer vos échanges d’assistance ; le traitement de cette demande peut dépendre des obligations de conservation applicables et des procédures de sauvegarde et de suppression du fournisseur de messagerie.</p>
+<h3>11. Hébergement du site</h3>
+<p>Ce site est hébergé sur GitHub Pages. Lors de votre visite, GitHub peut traiter des informations techniques de requête, telles que votre adresse IP et des informations sur le navigateur ou la requête, pour fournir et exploiter le site selon ses propres pratiques de confidentialité. Cette page ne contient ni publicité, ni SDK d’analyse, ni script de suivi.</p>
+<h3>12. Contact</h3>
+<p>Pour toute question concernant cette politique ou les pratiques de confidentialité de Timark :</p>
+<p><a href="mailto:woshiaojing@gmail.com">woshiaojing@gmail.com</a></p>
+</article>
+
+<article id="zh" lang="zh-Hans" aria-labelledby="zh-title">
+<h2 class="policy-title" id="zh-title">隐私政策</h2>
+<p class="date"><strong>生效日期：</strong>2026 年 12 月 4 日</p>
+<p>Timark 是一款帮助你整理物品、设置倒计时和接收提醒的 iOS 应用。</p>
+<p>Timark 旨在将物品信息保存在你的设备上，无需注册 Timark 账户，也不会自动将物品内容上传到我们的服务器。</p>
+<h3>1. 保存在设备上的信息</h3>
+<p>Timark 在设备本地保存以下信息：</p>
+<ul><li>在应用内拍摄的照片，包括缩略图和临时拍摄草稿。</li><li>物品名称、自定义文字和分类。</li><li>倒计时日期、时长和提醒设置。</li><li>应用偏好及管理物品所需的信息。</li></ul>
+<p>这些信息用于提供 Timark 的核心功能。应用不会自动将物品内容上传到开发者运营的服务器。你主动通过邮件发送的信息按下文说明处理。</p>
+<h3>2. 相机访问与日期识别</h3>
+<p>Timark 请求相机权限，以便拍摄物品和替换已有照片。照片保存在应用的本地存储中，可能保留原始图片元数据，例如拍摄信息和图片方向。</p>
+<p>Timark 使用 Apple Vision 在设备本地识别文字并提供日期建议。此识别过程不会将照片或识别文字发送至外部 OCR 服务。</p>
+<p>这些功能不需要访问你的照片图库或麦克风。</p>
+<h3>3. 通知</h3>
+<p>在你授权后，Timark 会安排本地倒计时提醒通知。通知可能包含物品名称、自定义文字或照片缩略图；根据你的 iOS 通知设置，这些内容可能显示在锁定屏幕上。</p>
+<p>你可以在 iOS 设置中管理通知权限及预览显示。</p>
+<h3>4. 数据收集与跟踪</h3>
+<p>Timark 目前不要求注册或使用 Timark 账户，不自动将物品内容上传至开发者运营的服务器，不使用广告跟踪器或第三方分析 SDK，也不出售你的个人数据。</p>
+<p>核心物品管理功能在本地运行，但这不意味着所有信息永远不会离开设备。Apple 服务、设备备份、支持邮件及本网站访问涉及本政策所述的其他处理过程。</p>
+<p>Apple 可能根据其隐私惯例及你的相关设置处理崩溃报告和诊断信息。根据这些设置及 Apple 服务，开发者可能获得诊断信息以排查问题。Timark 也可能生成用于排查问题的本地错误日志。</p>
+<h3>5. 应用内购买</h3>
+<p>Timark 可能通过 Apple 的应用内购买系统提供可选的一次性购买。购买、支付处理和恢复购买由 Apple 和 StoreKit 处理。</p>
+<p>Timark 不直接收集你的银行卡信息。Apple 对购买相关信息的处理适用其相应隐私惯例。</p>
+<h3>6. 设备备份</h3>
+<p>Timark 不提供自己的云同步服务，但根据设备设置，应用数据可能包含在由 iOS、iCloud 或你的电脑管理的备份中。</p>
+<p>这些备份由 Apple 系统及你选择的备份配置管理。在 Timark 中删除物品，不会立即删除已有备份中的所有副本；备份的保留和删除取决于相关备份系统及设置。</p>
+<h3>7. 数据保留与删除</h3>
+<p>使用 Timark 期间，物品信息会保留在本地，除非你删除或修改它们。</p>
+<p>你可以在应用中删除单个物品。删除物品或草稿时，Timark 会清理相关本地记录和图片文件；如果首次清理失败，部分操作可能稍后完成。</p>
+<p>卸载 Timark 通常会移除其本地应用数据，但已有设备备份及 iOS 的具体行为可能影响数据保留情况。</p>
+<p>Timark 不维护开发者运营的账户，也不保存自动上传的物品内容服务器副本；这不包括你为获得支持而主动发送给我们的信息。</p>
+<h3>8. 你的选择</h3>
+<ul><li>在 iOS 设置中允许或拒绝相机访问。</li><li>允许或拒绝通知，并管理通知预览。</li><li>编辑或删除 Timark 中的物品。</li><li>从设备卸载应用。</li></ul>
+<h3>9. 政策更新</h3>
+<p>如果 Timark 的功能或数据处理方式发生变化，我们可能更新本政策。更新版本将在同一公开网址发布，并在适当情况下修改生效日期。</p>
+<h3>10. 技术支持邮件</h3>
+<p>当你通过邮件联系我们时，我们会收到你使用的邮箱地址、邮件正文及你主动发送的附件。我们使用这些信息回复请求并排查你描述的问题。邮件传输和存储涉及你和我们使用的邮件服务提供商。</p>
+<p>请仅发送处理请求所需的信息。你可以联系我们请求删除支持邮件；该请求的处理可能受到适用的保留义务以及邮件服务商备份和删除流程的影响。</p>
+<h3>11. 网站托管</h3>
+<p>本隐私政策网站通过 GitHub Pages 托管。访问时，GitHub 可能根据其自身隐私惯例处理 IP 地址、浏览器或请求详情等技术请求信息，以提供和运行网站。本页面不包含广告、分析 SDK 或跟踪脚本。</p>
+<h3>12. 联系方式</h3>
+<p>如对本政策或 Timark 的隐私处理方式有疑问，请联系：</p>
+<p><a href="mailto:woshiaojing@gmail.com">woshiaojing@gmail.com</a></p>
+</article>
 
   <footer>© 2026 Timark. All rights reserved.</footer>
 </main>
 </body>
 </html>
+
